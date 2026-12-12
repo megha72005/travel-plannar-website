@@ -1,0 +1,8 @@
+pf=open("demofiles.txt","x")
+pf=open("demofiles.txt","w")
+pf.write("Anurudh")
+pf.write("Megha")
+pf.close()
+pf=open("demofiles.txt","r")
+print(pf.readable())
+pf.close()

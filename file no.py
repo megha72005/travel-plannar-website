@@ -1,0 +1,7 @@
+pf=open("demofile.txt","x")
+pf=open("demofile.txt","w")
+pf.write("Apple")
+pf.write("Orange")
+pf.close()
+pf=open("demofile.txt","r")
+print(pf.fileno())

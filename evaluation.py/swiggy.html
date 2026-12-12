@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding:0px;
+            box-sizing: border-box;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        body{
+            background-color: orangered;
+        }
+        .box1{
+            position: relative;
+            background: white;
+            height: 200px;
+            width: 400px;
+            border: 2px solid black;
+            top: 150px;
+            left:300px;
+        }
+        .box2{
+            position: absolute;
+            left: 500px;
+            height: 200px;
+            width: 400px;
+            border: 2px solid black;
+            background: white;
+            top: 0px;
+        }
+        nav{
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: flex-end;
+            padding: 20px 50px;
+        }
+        .para{
+            position:relative;
+            top: 20px;
+            left:500px;
+            color: white;
+            font-size: 50px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .logo{
+            position: absolute;
+            top: 20px;
+            left: 200px;
+            color: aliceblue;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">Swiggy corporate</a>
+        <a href="#">partner with us</a>
+        <button class="app-btn">Get the app</button>
+        <button class="sign-btn">Sign in</button>
+    </nav>
+    <h1 class="logo">Swiggy</h1>
+    <img src="swiggy-logo-png_seeklogo-634077.png" alt="" height="30px" width="30px" style="position: absolute;bottom: 0px; top: 25px; left: 160px;">
+    <p class="para"> 
+        Order food,shop<br>
+        groceries.Swiggy it!
+    </p>
+    <div class="search-box">
+        <select name="" id="" style="padding: 15px; position: absolute; top: 250px; left: 500px;">
+            <option value="">Enter your delivery location</option>
+            <option value="">Marthandam</option>
+            <option value="">Melpuram</option>
+            <option value="">Pulipanam</option>
+            <option value="">Swamiyarmadam</option>
+            <option value="">Thirparapu</option>
+            <option value="">Killiyoor</option>
+            <option value="">Chadayankuzhi</option>
+            <option value="">Chemmankalai</option>
+            <option value="">Nagercoil</option>
+            <option value="">Arumanai</option>
+            <option value="">Payanam</option>
+        </select>
+        <input style="padding: 15px; position: absolute;top: 250px; left: 710px;" type="search" placeholder="search for restaurant,item or more">
+    </div>
+    <div class="box1">
+    <h2>FOOD DELIVERY</h2><br>
+    <h2>FROM RESTAURANT</h2><br>
+    <h3 style="color: orangered;">UPTO 60% OFF</h3><br>
+    <button style="background-color: orangered; left:250px; bottom: 20px;">Explore</button>
+    <img src="IMG_1185-2.webp" alt="" height="100px" width="100px" style="position: absolute; left: 250px; bottom: 20px;">
+      <div class="box2">
+    <h3>INSTAMART</h3><br>
+    <h2>INSTANT GROCERY</h2><br>
+    <h3 style="color: orangered;">UPTO 60% OFF</h3><br>
+    <button style="background-color: orangered;">EXPLORE</button>
+    <img src="images.jpg" alt="" height="100px" width="100px" style="position: absolute; left:250px; bottom:20px;">
+    </div>
+    </div>
+    <img src="3103732-cover.jpg" alt="" height="150px" width="150px" style="position: relative; bottom: 150px; transform: rotate(35deg);">
+    <img src="images (1).jpg" alt="" height="150px" width="150px" style="position: relative; left: 1250px;bottom: 150px; transform: rotate(30deg);">
+</body>
+</html>
